@@ -1,4 +1,4 @@
-# Ajuda sobre Transformações em GLC
+# Ajuda sobre o Analisador Preditivo Tabular
 
 ## Interface do Sistema
 
